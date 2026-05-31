@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Venus</title>
+    <style>
+        body { background: black; color: white; font-family: Arial, sans-serif; margin: 0; padding: 20px; opacity: 0; transform: translateY(18px); animation: page-enter 0.9s ease-out forwards; }
+        .page { max-width: 1000px; margin: 0 auto; }
+        @keyframes page-enter { to { opacity: 1; transform: translateY(0); } }
+        button, .back-link { background: #111; color: white; border: 1px solid #777; padding: 12px 18px; font-size: 16px; cursor: pointer; text-decoration: none; display: inline-block; margin-bottom: 20px; }
+        button:hover, .back-link:hover { background: #222; }
+        h1 { font-size: 3rem; margin-bottom: 0.2em; }
+        .planet-image { width: 100%; max-width: 940px; border: 2px solid white; border-radius: 6px; }
+        .info { margin-top: 20px; line-height: 1.7; }
+        ul { list-style: disc inside; margin: 1em 0; }
+    </style>
+</head>
+<body>
+    <div class="page">
+        <a class="back-link" href="index.html">← Back to Main Menu</a>
+        <h1>Venus</h1>
+        <img class="planet-image" src="https://upload.wikimedia.org/wikipedia/commons/e/e5/Venus-real_color.jpg" alt="Venus in real color">
+        <div class="info">
+            <p>Venus is the second planet from the Sun and is similar in size to Earth. Its thick clouds trap heat, making it the hottest planet in the Solar System.</p>
+            <p>The surface is hidden beneath dense yellowish clouds, and the planet is often called Earth’s twin because of its comparable size and mass. However, Venus' runaway greenhouse climate makes it a hellish world with crushing pressure and acid rain.</p>
+            <ul>
+                <li>Venus rotates very slowly and in the opposite direction to most planets, so the Sun rises in the west.</li>
+                <li>Its atmosphere is mostly carbon dioxide, with clouds of sulfuric acid droplets.
+                </li>
+                <li>Surface temperatures reach around 460°C (860°F), hot enough to melt lead.</li>
+                <li>One Venus day is longer than one Venus year: it spins once in 243 Earth days but orbits the Sun in 225 Earth days.</li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>

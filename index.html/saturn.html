@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Saturn</title>
+    <style>
+        body { background: black; color: white; font-family: Arial, sans-serif; margin: 0; padding: 20px; opacity: 0; transform: translateY(18px); animation: page-enter 0.9s ease-out forwards; }
+        .page { max-width: 1000px; margin: 0 auto; }
+        @keyframes page-enter { to { opacity: 1; transform: translateY(0); } }
+        button, .back-link { background: #111; color: white; border: 1px solid #777; padding: 12px 18px; font-size: 16px; cursor: pointer; text-decoration: none; display: inline-block; margin-bottom: 20px; }
+        button:hover, .back-link:hover { background: #222; }
+        h1 { font-size: 3rem; margin-bottom: 0.2em; }
+        .planet-image { width: 100%; max-width: 940px; border: 2px solid white; border-radius: 6px; }
+        .info { margin-top: 20px; line-height: 1.7; }
+        ul { list-style: disc inside; margin: 1em 0; }
+    </style>
+</head>
+<body>
+    <div class="page">
+        <a class="back-link" href="index.html">← Back to Main Menu</a>
+        <h1>Saturn</h1>
+        <img class="planet-image" src="https://upload.wikimedia.org/wikipedia/commons/c/c7/Saturn_during_Equinox.jpg" alt="Saturn image">
+        <div class="info">
+            <p>Saturn is the sixth planet from the Sun and is most famous for its beautiful ring system. It is a gas giant made primarily of hydrogen and helium.</p>
+            <p>The rings are made of ice and rock, and Saturn's low density means it would float in water if there were a bathtub large enough. Its moons include Titan, which has a thick atmosphere and seas of liquid methane.</p>
+            <ul>
+                <li>Saturn's rings are made of ice and rock particles and stretch across hundreds of thousands of kilometers.</li>
+                <li>It has more than 80 known moons, including Titan and Enceladus.</li>
+                <li>A day on Saturn is about 10.7 Earth hours long.</li>
+                <li>Saturn is the least dense planet in the Solar System, with an average density less than water.</li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>

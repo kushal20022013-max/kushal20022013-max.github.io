@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Mars</title>
+    <style>
+        body { background: black; color: white; font-family: Arial, sans-serif; margin: 0; padding: 20px; opacity: 0; transform: translateY(18px); animation: page-enter 0.9s ease-out forwards; }
+        .page { max-width: 1000px; margin: 0 auto; }
+        @keyframes page-enter { to { opacity: 1; transform: translateY(0); } }
+        button, .back-link { background: #111; color: white; border: 1px solid #777; padding: 12px 18px; font-size: 16px; cursor: pointer; text-decoration: none; display: inline-block; margin-bottom: 20px; }
+        button:hover, .back-link:hover { background: #222; }
+        h1 { font-size: 3rem; margin-bottom: 0.2em; }
+        .planet-image { width: 100%; max-width: 940px; border: 2px solid white; border-radius: 6px; }
+        .info { margin-top: 20px; line-height: 1.7; }
+        ul { list-style: disc inside; margin: 1em 0; }
+    </style>
+</head>
+<body>
+    <div class="page">
+        <a class="back-link" href="index.html">← Back to Main Menu</a>
+        <h1>Mars</h1>
+        <img class="planet-image" src="https://upload.wikimedia.org/wikipedia/commons/0/02/OSIRIS_Mars_true_color.jpg" alt="Mars true color image">
+        <div class="info">
+            <p>Mars is the fourth planet from the Sun and is known as the Red Planet because of its iron-rich surface. NASA spacecraft have discovered evidence of ancient rivers, lakes, and possibly oceans.</p>
+            <p>The planet has huge volcanoes and deep canyons, and its cold polar caps contain frozen water and carbon dioxide. Mars is the target of many exploration missions because it may once have supported microbial life.</p>
+            <ul>
+                <li>Mars has the tallest volcano in the solar system, Olympus Mons, and a canyon system called Valles Marineris.</li>
+                <li>Its thin atmosphere is mostly carbon dioxide and cannot protect the surface from radiation.</li>
+                <li>One Mars year is about 687 Earth days, and a day on Mars is only slightly longer than Earth's.</li>
+                <li>Seasonal dust storms can cover most of the planet and change surface features over time.</li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>

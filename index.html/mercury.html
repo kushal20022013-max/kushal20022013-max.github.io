@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Mercury</title>
+    <style>
+        body { background: black; color: white; font-family: Arial, sans-serif; margin: 0; padding: 20px; opacity: 0; transform: translateY(18px); animation: page-enter 0.9s ease-out forwards; }
+        .page { max-width: 1000px; margin: 0 auto; }
+        @keyframes page-enter { to { opacity: 1; transform: translateY(0); } }
+        button, .back-link { background: #111; color: white; border: 1px solid #777; padding: 12px 18px; font-size: 16px; cursor: pointer; text-decoration: none; display: inline-block; margin-bottom: 20px; }
+        button:hover, .back-link:hover { background: #222; }
+        h1 { font-size: 3rem; margin-bottom: 0.2em; }
+        .planet-image { width: 100%; max-width: 940px; border: 2px solid white; border-radius: 6px; }
+        .info { margin-top: 20px; line-height: 1.7; }
+        ul { list-style: disc inside; margin: 1em 0; }
+    </style>
+</head>
+<body>
+    <div class="page">
+        <a class="back-link" href="index.html">← Back to Main Menu</a>
+        <h1>Mercury</h1>
+        <img class="planet-image" src="https://upload.wikimedia.org/wikipedia/commons/3/3b/Mercury_in_color_-_Prockter07.jpg" alt="Mercury in color">
+        <div class="info">
+            <p>Mercury is the smallest and innermost planet in the Solar System. It orbits closest to the Sun and has a rocky surface covered with craters, similar to the Moon.</p>
+            <p>Mercury has a very thin exosphere made of atoms blasted off the surface, and it still maintains a weak magnetic field despite its small size. The planet's surface temperatures swing from blazing hot in sunlight to freezing cold in shadow.</p>
+            <ul>
+                <li>Mercury is only slightly larger than Earth's Moon.</li>
+                <li>It has almost no atmosphere, so daytime temperatures can exceed 430°C and nighttime temperatures can drop below -180°C.</li>
+                <li>A Mercury year is only 88 Earth days long, while one rotation takes 59 Earth days.</li>
+                <li>The surface is marked by huge impact basins and cliffs formed as the planet cooled and contracted.</li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>

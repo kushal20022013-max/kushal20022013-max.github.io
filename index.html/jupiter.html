@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Jupiter</title>
+    <style>
+        body { background: black; color: white; font-family: Arial, sans-serif; margin: 0; padding: 20px; opacity: 0; transform: translateY(18px); animation: page-enter 0.9s ease-out forwards; }
+        .page { max-width: 1000px; margin: 0 auto; }
+        @keyframes page-enter { to { opacity: 1; transform: translateY(0); } }
+        button, .back-link { background: #111; color: white; border: 1px solid #777; padding: 12px 18px; font-size: 16px; cursor: pointer; text-decoration: none; display: inline-block; margin-bottom: 20px; }
+        button:hover, .back-link:hover { background: #222; }
+        h1 { font-size: 3rem; margin-bottom: 0.2em; }
+        .planet-image { width: 100%; max-width: 940px; border: 2px solid white; border-radius: 6px; }
+        .info { margin-top: 20px; line-height: 1.7; }
+        ul { list-style: disc inside; margin: 1em 0; }
+    </style>
+</head>
+<body>
+    <div class="page">
+        <a class="back-link" href="index.html">← Back to Main Menu</a>
+        <h1>Jupiter</h1>
+        <img class="planet-image" src="https://upload.wikimedia.org/wikipedia/commons/e/e2/Jupiter.jpg" alt="Jupiter image">
+        <div class="info">
+            <p>Jupiter is the largest planet in the Solar System and is a gas giant made mostly of hydrogen and helium. It has a famous storm called the Great Red Spot, which is larger than Earth.</p>
+            <p>Jupiter's swirling cloud bands and colorful storms are driven by powerful winds and internal heat. Its gravity shaped the Solar System early on, and its many moons include worlds with ice, volcanoes, and subsurface oceans.</p>
+            <ul>
+                <li>Jupiter has more than 79 known moons, including the four Galilean moons: Io, Europa, Ganymede, and Callisto.</li>
+                <li>Its powerful magnetic field is the strongest of any planet in the solar system.</li>
+                <li>One Jupiter day is just under 10 Earth hours, making it the fastest spinning planet.</li>
+                <li>Jupiter generates more heat than it receives from the Sun, due to slow gravitational contraction.</li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>
